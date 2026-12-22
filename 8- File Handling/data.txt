@@ -1,0 +1,21 @@
+Types of Files
+1- Text Files
+    .txt .csv .json .py
+
+2- Binary Files
+    .mp3 .jpg .exe
+
+Functions of File Handling
+open()
+read()
+write()
+close()
+
+Modes in File Handling
+
+r -> read mode
+w -> write mode
+a -> append mode
+x -> exclusive mode
+b -> binary mode
+r+ -> read + write mode

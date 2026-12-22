@@ -1,0 +1,16 @@
+Types of Errors
+1. Syntax Error -> the wrong format of language.
+    -> SyntaxError
+2. Runtime Error -> program is running successfully but some instructions are wrong. 
+    - ZeroDivisionError -> Divide by zero
+    - NameError -> Variable not defined
+    - TypeError -> Wrong data type
+    - ValueError -> Invalid value
+    - IndexError -> List index doesn't exist
+    - KeyError -> Dictionary key not found
+    - FileNotFoundError -> File doesn't exist
+    - AttributeError -> Object has no such attribute
+    - ImportError -> Module cannot be imported
+3. Logical Error -> code is run but output is wrong is unexpected.
+
+4. What is Exception? -> Exception handled the runtime Error which disturb the program during running.
